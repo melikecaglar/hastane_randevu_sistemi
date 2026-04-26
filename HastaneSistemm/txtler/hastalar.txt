@@ -1,0 +1,3 @@
+AD,SOYAD,TC,ŞİFRE,GEÇMİŞ
+Ekrem,İmamoglu,12345678900,ekremm34,Bilinmiyor
+Mert,Koçak,15935712344,merdo12,Bilinmiyor

@@ -1,0 +1,9 @@
+Ad,Soyad,ID,sifre,Görev
+Serdar,Çam,1980,serdar16,Yönetici
+Barış,Manço,111,bariş1,Doktor
+Sezen,Aksu,2,serce123,Doktor
+İpek,Elgun,56,sggh154,Doktor
+Ali,Veli,34,MshJUw5,Doktor
+Merve,Çolak,456,merve15,Doktor
+Arzu,Karayel,159,fizik1,Doktor
+Mert,Can,147,deneme123,Doktor
